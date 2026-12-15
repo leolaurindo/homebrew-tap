@@ -5,25 +5,25 @@ class Gixt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/leolaurindo/gixt/releases/download/v0.5.0/gixt_v0.5.0_darwin_arm64.tar.gz"
-      sha256 "2a552dfc2f4adff010e36e08f8eaee7bffa54363a18cc69e963560a5bff38716"
+      url "https://github.com/leolaurindo/gixt/releases/download/v0.6.1/gixt_v0.6.1_darwin_arm64.tar.gz"
+      sha256 "5a45e7c58393e12fc0c8a6aae114fdcd301f2b6592945adab2acc7ad0bc462d1"
     end
 
     on_intel do
-      url "https://github.com/leolaurindo/gixt/releases/download/v0.5.0/gixt_v0.5.0_darwin_amd64.tar.gz"
-      sha256 "425239690531f95e494e2f24281da3c7116ce5d9f339e9acf0ef9495ec729e35"
+      url "https://github.com/leolaurindo/gixt/releases/download/v0.6.1/gixt_v0.6.1_darwin_amd64.tar.gz"
+      sha256 "b3ccab7cc0a774ed9984eb09c40afb91ae09f86ebfc017ad7c37758e9fc0e38f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/leolaurindo/gixt/releases/download/v0.5.0/gixt_v0.5.0_linux_arm64.tar.gz"
-      sha256 "ec15c78ac462376e602437408482865493dbad1c9eef98ae2ddec690e7fbd1b7"
+      url "https://github.com/leolaurindo/gixt/releases/download/v0.6.1/gixt_v0.6.1_linux_arm64.tar.gz"
+      sha256 "cbf0804027634c02006ce6aa5d7bd8cc5dcd699baa6306f79f51f59e6631a6bd"
     end
 
     on_intel do
-      url "https://github.com/leolaurindo/gixt/releases/download/v0.5.0/gixt_v0.5.0_linux_amd64.tar.gz"
-      sha256 "12622612e6a05054695503109991c84f4d5b4e75b6c233b8991197f9d9d6fe53"
+      url "https://github.com/leolaurindo/gixt/releases/download/v0.6.1/gixt_v0.6.1_linux_amd64.tar.gz"
+      sha256 "936560800aa09526996641bd27b73d4f71894d62b64eee8b33aa8b184ab54dea"
     end
   end
 
