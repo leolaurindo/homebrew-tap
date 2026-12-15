@@ -32,6 +32,13 @@ class Gixt < Formula
     chmod 0555, bin/"gixt"
   end
 
+  def caveats
+    <<~EOS
+      If you use the gixt agent skill, update it with:
+        mkdir -p ~/.agents/skills/gixt && gixt self skill > ~/.agents/skills/gixt/SKILL.md
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/gixt --version")
   end
